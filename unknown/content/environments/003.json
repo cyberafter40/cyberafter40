@@ -1,0 +1,53 @@
+{
+  "id": "003",
+  "plaque": "238",
+  "target": "238",
+  "family": "ROOM",
+  "title": "ROOM",
+  "beatLimit": 14,
+  "trace": false,
+  "ghostSurface": "table",
+  "props": [
+    {
+      "id": "pencil",
+      "archetype": "pencil",
+      "at": [
+        0.24,
+        0.74
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "table",
+      "archetype": "table",
+      "at": [
+        0.5,
+        0.64
+      ],
+      "channels": [
+        "surface",
+        "gaze",
+        "proximity"
+      ],
+      "memoryKey": "table-003"
+    },
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.8,
+        0.46
+      ],
+      "channels": [
+        "aperture",
+        "gaze",
+        "proximity"
+      ],
+      "role": "exit"
+    }
+  ]
+}

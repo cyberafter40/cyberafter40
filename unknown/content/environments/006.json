@@ -1,0 +1,108 @@
+{
+  "id": "006",
+  "plaque": "046",
+  "target": "046",
+  "family": "FOREST",
+  "title": "FOREST",
+  "beatLimit": 4,
+  "trace": true,
+  "props": [
+    {
+      "id": "tree-1",
+      "archetype": "tree",
+      "at": [
+        0.14,
+        0.52
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "tree-2",
+      "archetype": "tree",
+      "at": [
+        0.26,
+        0.52
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "tree-3",
+      "archetype": "tree",
+      "at": [
+        0.38,
+        0.52
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "tree-4",
+      "archetype": "tree",
+      "at": [
+        0.5,
+        0.52
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "tree-5",
+      "archetype": "tree",
+      "at": [
+        0.6,
+        0.36
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "tree-6",
+      "archetype": "tree",
+      "at": [
+        0.6,
+        0.68
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "tree-7",
+      "archetype": "tree",
+      "at": [
+        0.71,
+        0.52
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "path",
+      "archetype": "path",
+      "at": [
+        0.88,
+        0.66
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ],
+      "role": "exit"
+    }
+  ]
+}

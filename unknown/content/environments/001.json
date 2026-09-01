@@ -1,0 +1,26 @@
+{
+  "id": "001",
+  "plaque": "001",
+  "target": "001",
+  "family": "ROOM",
+  "title": "ROOM",
+  "beatLimit": 8,
+  "trace": false,
+  "props": [
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.5,
+        0.46
+      ],
+      "channels": [
+        "aperture",
+        "gaze",
+        "proximity"
+      ],
+      "role": "exit",
+      "glyph": 1
+    }
+  ]
+}

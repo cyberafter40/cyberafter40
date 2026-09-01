@@ -29,7 +29,9 @@
     "src/games/**/*.ts",
     "src/daily/**/*.ts",
     "src/utils/**/*.ts",
-    "src/i18n/**/*.ts"
+    "src/i18n/**/*.ts",
+    "unknown/engine/**/*.ts",
+    "unknown/content/**/*.ts"
   ],
   "exclude": ["node_modules"]
 }

@@ -1,0 +1,101 @@
+{
+  "id": "021",
+  "plaque": null,
+  "target": "@transcript",
+  "family": "SURREAL",
+  "title": "ROOM",
+  "beatLimit": 24,
+  "trace": true,
+  "accepts": [],
+  "ghostSurface": "table",
+  "props": [
+    {
+      "id": "pencil",
+      "archetype": "pencil",
+      "at": [
+        0.16,
+        0.76
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "chair",
+      "archetype": "chair",
+      "at": [
+        0.3,
+        0.68
+      ],
+      "channels": [
+        "carry",
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "table",
+      "archetype": "table",
+      "at": [
+        0.48,
+        0.64
+      ],
+      "channels": [
+        "surface",
+        "gaze",
+        "proximity"
+      ]
+    },
+    {
+      "id": "window",
+      "archetype": "window",
+      "at": [
+        0.66,
+        0.36
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ]
+    },
+    {
+      "id": "lamp",
+      "archetype": "lamp",
+      "at": [
+        0.8,
+        0.3
+      ],
+      "channels": [
+        "surface",
+        "gaze"
+      ]
+    },
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.5,
+        0.44
+      ],
+      "channels": [
+        "aperture",
+        "gaze",
+        "proximity"
+      ],
+      "glyph": 1
+    },
+    {
+      "id": "threshold",
+      "archetype": "path",
+      "at": [
+        0.94,
+        0.56
+      ],
+      "channels": [],
+      "role": "exit"
+    }
+  ],
+  "plaqueAs": "glyphs"
+}

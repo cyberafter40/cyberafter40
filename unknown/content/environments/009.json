@@ -1,0 +1,159 @@
+{
+  "id": "009",
+  "plaque": "314",
+  "target": "314",
+  "family": "WATER",
+  "title": "SHORE",
+  "beatLimit": 22,
+  "trace": true,
+  "cycle": 3,
+  "startsHolding": "driftwood",
+  "props": [
+    {
+      "id": "driftwood",
+      "archetype": "branch",
+      "at": [
+        0.04,
+        0.86
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "shell-a",
+      "archetype": "shell",
+      "at": [
+        0.09,
+        0.78
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ],
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "rock-a",
+      "archetype": "rock",
+      "at": [
+        0.17,
+        0.7
+      ],
+      "channels": [
+        "gaze",
+        "proximity"
+      ]
+    },
+    {
+      "id": "rock-b",
+      "archetype": "rock",
+      "at": [
+        0.27,
+        0.73
+      ],
+      "channels": [
+        "surface",
+        "gaze"
+      ]
+    },
+    {
+      "id": "water",
+      "archetype": "water",
+      "at": [
+        0.47,
+        0.84
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "boat",
+      "archetype": "boat",
+      "at": [
+        0.63,
+        0.6
+      ],
+      "channels": [
+        "gaze",
+        "proximity"
+      ],
+      "phases": [
+        0
+      ]
+    },
+    {
+      "id": "shell-b",
+      "archetype": "shell",
+      "at": [
+        0.72,
+        0.8
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ],
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "shell-c",
+      "archetype": "shell",
+      "at": [
+        0.78,
+        0.85
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ],
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "shell-d",
+      "archetype": "shell",
+      "at": [
+        0.84,
+        0.79
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ],
+      "phases": [
+        1
+      ]
+    },
+    {
+      "id": "rock-c",
+      "archetype": "rock",
+      "at": [
+        0.885,
+        0.68
+      ],
+      "channels": [
+        "gaze",
+        "proximity"
+      ]
+    },
+    {
+      "id": "path",
+      "archetype": "path",
+      "at": [
+        0.965,
+        0.46
+      ],
+      "channels": [],
+      "role": "exit"
+    }
+  ]
+}

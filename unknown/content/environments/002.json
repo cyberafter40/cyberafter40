@@ -1,0 +1,37 @@
+{
+  "id": "002",
+  "plaque": "019",
+  "target": "019",
+  "family": "ROOM",
+  "title": "ROOM",
+  "beatLimit": 8,
+  "trace": false,
+  "ghostSurface": "door",
+  "props": [
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.34,
+        0.46
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "role": "exit"
+    },
+    {
+      "id": "window",
+      "archetype": "window",
+      "at": [
+        0.72,
+        0.38
+      ],
+      "channels": [
+        "aperture",
+        "gaze",
+        "proximity"
+      ]
+    }
+  ]
+}

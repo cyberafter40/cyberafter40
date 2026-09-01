@@ -1,0 +1,60 @@
+{
+  "id": "015",
+  "plaque": "027",
+  "target": "027",
+  "family": "FACILITY",
+  "title": "FACILITY",
+  "beatLimit": 12,
+  "trace": true,
+  "ghostSurface": "monitor",
+  "props": [
+    {
+      "id": "cable",
+      "archetype": "cable",
+      "at": [
+        0.2,
+        0.76
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "monitor",
+      "archetype": "monitor",
+      "at": [
+        0.46,
+        0.44
+      ],
+      "channels": [
+        "surface",
+        "gaze"
+      ],
+      "destructible": true
+    },
+    {
+      "id": "lamp",
+      "archetype": "lamp",
+      "at": [
+        0.68,
+        0.34
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ]
+    },
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.9,
+        0.48
+      ],
+      "channels": [],
+      "role": "exit"
+    }
+  ]
+}

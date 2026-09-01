@@ -1,0 +1,96 @@
+{
+  "id": "017",
+  "plaque": "3?7",
+  "target": "357",
+  "family": "SURREAL",
+  "title": "CEMETERY",
+  "beatLimit": 16,
+  "trace": true,
+  "startsHolding": "shard",
+  "props": [
+    {
+      "id": "shard",
+      "archetype": "shard",
+      "at": [
+        0.04,
+        0.84
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "grave-1",
+      "archetype": "gravestone",
+      "at": [
+        0.16,
+        0.62
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "label": "9-1"
+    },
+    {
+      "id": "grave-2",
+      "archetype": "gravestone",
+      "at": [
+        0.3,
+        0.64
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "label": "8-2"
+    },
+    {
+      "id": "grave-3",
+      "archetype": "gravestone",
+      "at": [
+        0.44,
+        0.62
+      ],
+      "channels": [
+        "gaze",
+        "surface"
+      ],
+      "label": "7-3"
+    },
+    {
+      "id": "grave-4",
+      "archetype": "gravestone",
+      "at": [
+        0.58,
+        0.64
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "label": "6-4"
+    },
+    {
+      "id": "grave-5",
+      "archetype": "gravestone",
+      "at": [
+        0.72,
+        0.62
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "label": "5-"
+    },
+    {
+      "id": "gate",
+      "archetype": "door",
+      "at": [
+        0.9,
+        0.5
+      ],
+      "channels": [],
+      "role": "exit"
+    }
+  ]
+}

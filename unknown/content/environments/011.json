@@ -1,0 +1,48 @@
+{
+  "id": "011",
+  "plaque": "2",
+  "target": "2",
+  "family": "WATER",
+  "title": "MIRROR",
+  "beatLimit": 8,
+  "trace": true,
+  "props": [
+    {
+      "id": "mirror",
+      "archetype": "mirror",
+      "at": [
+        0.55,
+        0.4
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "reflects": true
+    },
+    {
+      "id": "stone",
+      "archetype": "stone",
+      "at": [
+        0.28,
+        0.72
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "glyph": 2
+    },
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.86,
+        0.48
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "role": "exit"
+    }
+  ]
+}

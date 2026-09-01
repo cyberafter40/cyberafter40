@@ -1,0 +1,150 @@
+/*
+ * There is almost nothing here on purpose. The environment is the interface;
+ * the only chrome in the game is three small marks in the corners and a
+ * notebook that is blank until the player writes in it.
+ */
+
+:root {
+  --ground: #0a0b0d;
+  --line: #d6d2c8;
+  --dim: #4c4a45;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--ground);
+  color: var(--line);
+  font: 13px/1.5 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app { position: fixed; inset: 0; }
+
+/* A class rule with a `display` beats the user agent's `[hidden]`, and an
+   overlay that never actually hides washes the whole scene out. */
+[hidden] { display: none !important; }
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: block;
+  touch-action: manipulation;
+}
+
+/* --- the three marks ----------------------------------------------------- */
+
+.marks {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 16px;
+  pointer-events: none;
+}
+
+.mark {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.22;
+  transition: opacity 200ms ease;
+  pointer-events: auto;
+  position: relative;
+}
+
+.mark:hover, .mark:focus-visible { opacity: 0.7; outline: none; }
+
+.mark::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 1px solid var(--line);
+}
+
+.mark-notes::before { border-radius: 0; }
+.mark-again::before { border-radius: 50%; }
+.mark-back::before { border-radius: 50%; border-style: dashed; }
+.mark-back[hidden] { display: none; }
+
+/* The reset mark sits alone in the middle so it is never a neighbour of the
+   notebook — starting over by accident would cost real work. */
+.mark-again { margin: 0 auto; }
+
+/* --- notebook ------------------------------------------------------------ */
+
+.notebook {
+  position: absolute;
+  inset: 6% 6% 12% 6%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background: rgba(10, 11, 13, 0.94);
+  border: 1px solid var(--dim);
+  padding: 12px;
+  z-index: 5;
+}
+
+@media (max-width: 720px) {
+  .notebook { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+}
+
+.notebook-text {
+  width: 100%;
+  height: 100%;
+  resize: none;
+  background: transparent;
+  border: 0;
+  color: var(--line);
+  font: inherit;
+  line-height: 1.8;
+  outline: none;
+}
+
+.notebook-sketch {
+  width: 100%;
+  height: 100%;
+  border-left: 1px solid var(--dim);
+  touch-action: none;
+  cursor: crosshair;
+}
+
+@media (max-width: 720px) {
+  .notebook-sketch { border-left: 0; border-top: 1px solid var(--dim); }
+}
+
+/* --- the index ----------------------------------------------------------- */
+
+.index-panel {
+  position: absolute;
+  left: 16px;
+  bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 60vh;
+  overflow: auto;
+  z-index: 4;
+}
+
+.index-entry {
+  background: transparent;
+  border: 0;
+  color: var(--line);
+  opacity: 0.45;
+  font: inherit;
+  text-align: left;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+.index-entry:hover, .index-entry:focus-visible { opacity: 1; outline: none; }

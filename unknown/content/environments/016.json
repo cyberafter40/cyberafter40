@@ -1,0 +1,61 @@
+{
+  "id": "016",
+  "plaque": "053",
+  "target": "053",
+  "family": "SURREAL",
+  "title": "CLEARING",
+  "beatLimit": 12,
+  "trace": true,
+  "accepts": [
+    "branch",
+    "pencil",
+    "stone",
+    "cable",
+    "shard"
+  ],
+  "acceptAt": [
+    0.14,
+    0.78
+  ],
+  "props": [
+    {
+      "id": "stone",
+      "archetype": "stone",
+      "at": [
+        0.32,
+        0.72
+      ],
+      "channels": [
+        "surface",
+        "gaze"
+      ],
+      "memoryKey": "stone-forest"
+    },
+    {
+      "id": "tree",
+      "archetype": "tree",
+      "at": [
+        0.6,
+        0.46
+      ],
+      "channels": [
+        "surface",
+        "gaze",
+        "proximity"
+      ]
+    },
+    {
+      "id": "path",
+      "archetype": "path",
+      "at": [
+        0.9,
+        0.64
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ],
+      "role": "exit"
+    }
+  ]
+}

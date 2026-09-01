@@ -1,0 +1,75 @@
+{
+  "id": "007",
+  "plaque": "023",
+  "target": "023",
+  "family": "FOREST",
+  "title": "FOREST",
+  "beatLimit": 12,
+  "trace": true,
+  "props": [
+    {
+      "id": "bird",
+      "archetype": "bird",
+      "at": [
+        0.1,
+        0.22
+      ],
+      "channels": [
+        "gaze"
+      ]
+    },
+    {
+      "id": "branch",
+      "archetype": "branch",
+      "at": [
+        0.3,
+        0.76
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "stone",
+      "archetype": "stone",
+      "at": [
+        0.5,
+        0.7
+      ],
+      "channels": [
+        "surface",
+        "gaze",
+        "proximity"
+      ],
+      "memoryKey": "stone-forest"
+    },
+    {
+      "id": "tree",
+      "archetype": "tree",
+      "at": [
+        0.7,
+        0.46
+      ],
+      "channels": [
+        "proximity",
+        "gaze",
+        "surface"
+      ]
+    },
+    {
+      "id": "path",
+      "archetype": "path",
+      "at": [
+        0.9,
+        0.66
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ],
+      "role": "exit"
+    }
+  ]
+}

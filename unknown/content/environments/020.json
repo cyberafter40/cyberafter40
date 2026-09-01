@@ -1,0 +1,45 @@
+{
+  "id": "020",
+  "plaque": "5",
+  "target": "5",
+  "family": "SURREAL",
+  "title": "WATCHTOWER",
+  "beatLimit": 6,
+  "trace": true,
+  "props": [
+    {
+      "id": "path",
+      "archetype": "path",
+      "at": [
+        0.2,
+        0.78
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "tower",
+      "archetype": "tower",
+      "at": [
+        0.56,
+        0.3
+      ],
+      "channels": [
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "gate",
+      "archetype": "door",
+      "at": [
+        0.9,
+        0.6
+      ],
+      "channels": [],
+      "role": "exit"
+    }
+  ]
+}

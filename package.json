@@ -22,7 +22,9 @@
     "test:ui": "jest --config jest.ui.config.js",
     "test:e2e": "./scripts/e2e.sh",
     "build:webmvp": "node webmvp/build.mjs",
-    "deploy:webmvp": "npm run build:webmvp && firebase deploy --only hosting"
+    "deploy:webmvp": "npm run build:webmvp && firebase deploy --only hosting",
+    "build:unknown": "node unknown/build.mjs",
+    "smoke:unknown": "node unknown/build.mjs && node unknown/smoke.mjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "~3.2.3",

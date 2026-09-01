@@ -1,0 +1,118 @@
+{
+  "id": "013",
+  "plaque": "117",
+  "target": "117",
+  "family": "FACILITY",
+  "title": "FACILITY",
+  "beatLimit": 16,
+  "trace": true,
+  "startsHolding": "bar",
+  "ghostSurface": "monitor-a",
+  "props": [
+    {
+      "id": "bar",
+      "archetype": "cable",
+      "at": [
+        0.04,
+        0.84
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "hatch-a",
+      "archetype": "hatch",
+      "at": [
+        0.12,
+        0.5
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ]
+    },
+    {
+      "id": "monitor-a",
+      "archetype": "monitor",
+      "at": [
+        0.24,
+        0.42
+      ],
+      "channels": [
+        "gaze"
+      ]
+    },
+    {
+      "id": "monitor-b",
+      "archetype": "monitor",
+      "at": [
+        0.34,
+        0.42
+      ],
+      "channels": [
+        "gaze"
+      ]
+    },
+    {
+      "id": "switch-a",
+      "archetype": "switch",
+      "at": [
+        0.45,
+        0.5
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ]
+    },
+    {
+      "id": "monitor-c",
+      "archetype": "monitor",
+      "at": [
+        0.56,
+        0.42
+      ],
+      "channels": [
+        "gaze"
+      ]
+    },
+    {
+      "id": "switch-b",
+      "archetype": "switch",
+      "at": [
+        0.66,
+        0.5
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ]
+    },
+    {
+      "id": "lamp",
+      "archetype": "lamp",
+      "at": [
+        0.78,
+        0.34
+      ],
+      "channels": [
+        "surface",
+        "gaze"
+      ],
+      "destructible": true
+    },
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.92,
+        0.48
+      ],
+      "channels": [],
+      "role": "exit"
+    }
+  ]
+}

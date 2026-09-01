@@ -1,0 +1,34 @@
+{
+  "id": "014",
+  "plaque": "145",
+  "target": "145",
+  "family": "FACILITY",
+  "title": "FACILITY",
+  "beatLimit": 12,
+  "trace": true,
+  "props": [
+    {
+      "id": "hatch",
+      "archetype": "hatch",
+      "at": [
+        0.44,
+        0.48
+      ],
+      "channels": [
+        "aperture",
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.86,
+        0.48
+      ],
+      "channels": [],
+      "role": "exit"
+    }
+  ]
+}

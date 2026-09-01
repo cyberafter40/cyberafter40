@@ -36,3 +36,6 @@ blob-report/
 
 # Generated web MVP bundle
 webmvp/dist/
+
+# Generated UNKNOWN bundle
+unknown/dist/

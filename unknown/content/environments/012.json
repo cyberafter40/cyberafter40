@@ -1,0 +1,51 @@
+{
+  "id": "012",
+  "plaque": "968",
+  "target": "241",
+  "family": "WATER",
+  "title": "LAKE",
+  "beatLimit": 18,
+  "trace": true,
+  "ghostSurface": "stone",
+  "props": [
+    {
+      "id": "stone",
+      "archetype": "stone",
+      "at": [
+        0.16,
+        0.68
+      ],
+      "channels": [
+        "carry",
+        "gaze"
+      ],
+      "tool": true
+    },
+    {
+      "id": "water",
+      "archetype": "water",
+      "at": [
+        0.48,
+        0.78
+      ],
+      "channels": [
+        "gaze",
+        "proximity"
+      ],
+      "reflects": true
+    },
+    {
+      "id": "gate",
+      "archetype": "door",
+      "at": [
+        0.82,
+        0.46
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ],
+      "role": "exit"
+    }
+  ]
+}

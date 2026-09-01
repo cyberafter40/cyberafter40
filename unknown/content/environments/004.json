@@ -1,0 +1,62 @@
+{
+  "id": "004",
+  "plaque": "04",
+  "target": "04",
+  "family": "ROOM",
+  "title": "ROOM",
+  "beatLimit": 10,
+  "trace": false,
+  "props": [
+    {
+      "id": "clock",
+      "archetype": "clock",
+      "at": [
+        0.18,
+        0.24
+      ],
+      "channels": [
+        "gaze"
+      ],
+      "label": "314"
+    },
+    {
+      "id": "chair",
+      "archetype": "chair",
+      "at": [
+        0.3,
+        0.66
+      ],
+      "channels": [
+        "carry",
+        "proximity",
+        "gaze"
+      ]
+    },
+    {
+      "id": "lamp",
+      "archetype": "lamp",
+      "at": [
+        0.68,
+        0.34
+      ],
+      "channels": [
+        "aperture",
+        "gaze"
+      ]
+    },
+    {
+      "id": "door",
+      "archetype": "door",
+      "at": [
+        0.84,
+        0.46
+      ],
+      "channels": [
+        "aperture",
+        "gaze",
+        "proximity"
+      ],
+      "role": "exit"
+    }
+  ]
+}
