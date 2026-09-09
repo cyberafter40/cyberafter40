@@ -619,3 +619,8 @@ Seven items. Three are hard blockers.
 **STAGE GATE.** Stop here. Twelve-month architecture (Stage 4) does not begin
 until this Master Mystery is approved, and specifically until items 1–3 above are
 accepted as buildable.
+
+---
+
+**APPROVED.** The three blockers were accepted as buildable. Continued in
+`STORY_BIBLE.md` (Stage 3) and `ARCHITECTURE_12_MONTH.md` (Stages 4–5).
